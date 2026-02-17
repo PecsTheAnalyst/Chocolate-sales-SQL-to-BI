@@ -52,7 +52,8 @@ The goal is to provide business stakeholders with a single-pane-of-glass view of
 ## 🖥️ Dashboard Pages
 
 ### Page 1 — Sales Overview
-![Sales Overview](assets/screenshots/01_sales_overview.png)
+[Sales Overview]<img width="1288" height="787" alt="Screenshot 2026-02-16 124210" src="https://github.com/user-attachments/assets/b4e89079-e883-4a87-bf3f-18e97343c52e" />
+
 
 The executive summary page. Key components:
 - **KPI Cards** — Total Sales, Total Orders, Total Boxes, Total Customers (with averages)
@@ -66,7 +67,7 @@ The executive summary page. Key components:
 ---
 
 ### Page 2 — Product Performance
-![Product Performance](assets/screenshots/02_product_performance.png)
+<img width="1291" height="789" alt="Screenshot 2026-02-16 124242" src="https://github.com/user-attachments/assets/1ea25d35-8721-49dd-b1ce-f1527e79ace4" />
 
 Deep-dive into product-level analytics:
 - **KPI Bar** — Total Sales, Total Orders, Avg Boxes, Total Customers
@@ -78,7 +79,8 @@ Deep-dive into product-level analytics:
 ---
 
 ### Page 3 — Salesperson Performance
-![Salesperson Performance](assets/screenshots/03_salesperson_performance.png)
+<img width="1287" height="790" alt="Screenshot 2026-02-16 124306" src="https://github.com/user-attachments/assets/20cdd752-d9b6-427c-8b74-4fa90ade510b" />
+
 
 Individual sales rep analytics:
 - **Highest Boxes by Salesperson** — Roddy Speechley leads with 269 shipments
@@ -372,7 +374,7 @@ Expected output — 10 views in the `dbo` schema:
 ### Step 2 — Open the Power BI Report
 
 1. Download and install [Power BI Desktop](https://powerbi.microsoft.com/desktop/)
-2. Open `SQL_TO_BI_work.pbix`
+2. Open `SQL_TO_BI_work.pbix` - [PowerBI Report](https://app.powerbi.com/links/g81sgWJwVm?ctid=51a04ec3-152b-485d-89f3-178017178a33&pbi_source=linkShare)
 3. When prompted, update the data source connection:
    - Go to **Home → Transform Data → Data Source Settings**
    - Update the **Server** and **Database** name to match your SQL Server instance
