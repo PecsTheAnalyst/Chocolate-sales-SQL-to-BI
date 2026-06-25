@@ -52,7 +52,7 @@ The goal is to provide business stakeholders with a single-pane-of-glass view of
 ## 🖥️ Dashboard Pages
 
 ### Page 1 — Sales Overview
-[Sales Overview]<img width="1288" height="787" alt="Screenshot 2026-02-16 124210" src="https://github.com/user-attachments/assets/b4e89079-e883-4a87-bf3f-18e97343c52e" />
+<img width="1288" height="787" alt="Screenshot 2026-02-16 124210" src="https://github.com/user-attachments/assets/b4e89079-e883-4a87-bf3f-18e97343c52e" />
 
 
 The executive summary page. Key components:
